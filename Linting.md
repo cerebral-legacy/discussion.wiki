@@ -14,5 +14,9 @@ All source and test files written in `javascript` should be covered by lint tool
   "pretest": "npm run lint"
 ```
 
+## Automatic formatter
+
+Just run `standard --format` to get most of work automaticallly, then resolve messages from output.
+
 [standard-npm]: https://npmjs.com/package/standard
 [eslint-config-standard-npm]: https://npmjs.com/package/eslint-config-standard
